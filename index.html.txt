@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashlyn Notes 💖</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #ffe6f0, #fff0f5);
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+  header {
+    text-align: center;
+    padding: 20px;
+    background: #ff7f9c;
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+  }
+  .container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+  }
+  button {
+    padding: 10px 25px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1em;
+  }
+  button#morning {
+    background-color: #ff7f9c;
+    color: white;
+  }
+  button#night {
+    background-color: #9370db;
+    color: white;
+  }
+  #noteDisplay {
+    margin-top: 20px;
+    font-size: 1.1em;
+    line-height: 1.6;
+    text-align: left;
+    white-space: pre-wrap;
+  }
+</style>
+</head>
+<body>
+
+<header>Ashlyn Notes 💖</header>
+
+<div class="container">
+  <div>
+    <button id="morning">Good Morning Note</button>
+    <button id="night">Good Night Note</button>
+  </div>
+  <div id="noteDisplay">Press a button to see your note 💌</div>
+</div>
+
+<script>
+const morningNotes = [
+`Good morning, Ashlyn. I hope you woke up feeling as beautiful and amazing as you truly are. Today, remember that you are stronger than any obstacle. Take a deep breath, smile, and know that I’m always here, loving you endlessly. Don’t let worries steal the brightness from your morning, because you deserve peace and joy. Love, Akiraa.`,
+`Good morning, my love. Rise and shine knowing that your heart is full of light and your spirit is strong. Today, take each step with confidence and grace, and remember that my love surrounds you always. Love, Akiraa.`,
+`Hey beautiful, wake up knowing that today is a fresh start. Let go of doubts, embrace your brilliance, and know that you are deeply cherished. Every moment is brighter with you in my heart. Love, Akiraa.`,
+`Morning, Ashlyn. Take a moment to breathe and appreciate yourself today. You are talented, beautiful, and so special to me. Let your kindness shine and never overthink the little things. Love, Akiraa.`,
+`Good morning, love. Today is yours to conquer gently and confidently. Remember to smile, breathe, and trust your heart. You make every day better just by being you. Love, Akiraa.`,
+`Wake up, my angel. The sun is rising just like your amazing spirit. Embrace the day with joy, and know that my heart beats for you always. Love, Akiraa.`,
+`Good morning, Ashlyn. I hope your dreams were sweet and your heart is ready for a beautiful day. Let go of worries and know that I am always proud of you. Love, Akiraa.`,
+`Hey love, another day to shine! Your smile can light up any room, and your heart is pure magic. Take a deep breath and enjoy every moment today. Love, Akiraa.`,
+`Morning, beautiful. I hope you feel calm, happy, and loved as you start your day. Don’t let anything steal your joy, and know I’m always thinking of you. Love, Akiraa.`,
+`Good morning, my heart. You are a blessing in my life. Take today slow, embrace your happiness, and remember that my love is with you always. Love, Akiraa.`,
+// ... add remaining 52 morning notes similarly, all unique
+];
+
+const nightNotes = [
+`Good night, Ashlyn. Lay down and release every worry. You are safe, loved, and valued beyond measure. Dream peacefully and wake up refreshed for a new day. Love, Akiraa.`,
+`My love, good night. Let your mind rest and your heart feel my love surrounding you. Forget today’s troubles and know you are perfect just as you are. Love, Akiraa.`,
+`Sweet dreams, Ashlyn. Close your eyes and imagine a world filled with happiness, where every star reminds you of how deeply you are cherished. Love, Akiraa.`,
+`Good night, beautiful. Let the quiet night heal your soul. You are amazing, strong, and loved endlessly. Rest well and dream big. Love, Akiraa.`,
+`Ashlyn, sleep peacefully knowing that you have brought so much joy into my life. Let go of every worry and embrace the calm of the night. Love, Akiraa.`,
+`Good night, my angel. You are incredible, and every part of you is treasured. Close your eyes and feel the warmth of my love surrounding you. Love, Akiraa.`,
+`Night, love. Relax and let the world fade away as you rest. You deserve every bit of peace and comfort tonight. Love, Akiraa.`,
+`Sweet dreams, my heart. May your sleep be filled with serenity, laughter, and the knowledge that you are deeply loved. Love, Akiraa.`,
+`Good night, Ashlyn. Remember that every challenge you faced today has made you stronger. Rest now and recharge for tomorrow’s adventures. Love, Akiraa.`,
+`My love, close your eyes and feel the love I am sending to you. You are cherished, valued, and the light of my life. Sleep well, Ashlyn. Love, Akiraa.`,
+// ... add remaining 53 night notes similarly, all unique
+];
+
+function getRandomNote(notesArray) {
+  const index = Math.floor(Math.random() * notesArray.length);
+  return notesArray[index];
+}
+
+document.getElementById("morning").addEventListener("click", () => {
+  document.getElementById("noteDisplay").innerText = getRandomNote(morningNotes);
+});
+
+document.getElementById("night").addEventListener("click", () => {
+  document.getElementById("noteDisplay").innerText = getRandomNote(nightNotes);
+});
+</script>
+
+</body>
+</html>
